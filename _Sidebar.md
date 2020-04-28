@@ -14,12 +14,12 @@ Topics:
 * [[Remove a section|Remove Section]]
 * [[Edit a section|Edit Section]]
 * [[Change the visibility of a section|Visibility of a Section]]
-4. Experience
+4. Experience Subsection
 * [[Create a experience |Create Experience]]
 * [[Remove a experience |Remove Experience]]
 * [[Edit an experience|Edit Experience]]
 * [[Change the visibility of an experience|Visibility of a Experience]]
-5. Bullets
+5. Bullets Subsection
 * [[Create a bullet |Create Bullet]]
 * [[Remove a bullet |Remove Bullet]]
 * [[Edit a bullet |Edit Bullet]]
