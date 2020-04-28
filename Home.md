@@ -7,11 +7,14 @@ Topics:
 * [[Save current resume|Save Resume]]
 * [[Render resume as PDF|Render Resume as PDF]]
 
-Section
-* [[Create a section|Nothing]]
-* [[Edit a section|Nothing]]
-* [[Change the visibility of a section|Nothing]]
+* [[Create a section|Create Section]]
+* [[Edit a section|Edit Section]]
+* [[Change the visibility of a section|Visibility of a Section]]
 
-* [[Edit an experience|Nothing]]
-* [[Change the visibility of an experience|Nothing]]
-* [[Change the visibility of a bullet|Nothing]]
+* [[Create a experience |Create Experience]]
+* [[Edit an experience|Edit Experience]]
+* [[Change the visibility of an experience|Visibility of a Experience]]
+
+* [[Create a bullet |Create Bullet]]
+* [[Edit a bullet |Edit Bullet]]
+* [[Change the visibility of a bullet|Visibility of a Bullet]]
