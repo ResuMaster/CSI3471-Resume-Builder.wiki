@@ -11,4 +11,5 @@ Simply click the **Create a New Resume** button to open the _ResuMaster_ editor 
 ***
 
 Previous Topic: [[Terminology|Terminology for ResuMaster]]
+
 Next Topic: [[Open an existing resume]]
