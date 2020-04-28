@@ -10,7 +10,7 @@
     * [[Save your work]]
     * [[Generate resume PDF]]
     * [[Sharing your resume via email]]
-1. [[Sections|Sections]]
+1. Resume Sections
     * [[Types of sections]]
     * [[Create a section]]
     * [[Remove a section]]
