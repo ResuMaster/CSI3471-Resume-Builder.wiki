@@ -1,7 +1,15 @@
-## Editing Headers
+## Common features
 
-## Editing Text Blurbs
+## Header-specific features
 
-## Editing Bullet Points
+## Text Blurb-specific features
 
-## Editing Experience Lists
+## Bullet Points-specific features
+
+## Experience List-specific features
+
+***
+
+Previous Topic: [[Create a section]]
+
+Next Topic: [[Remove a section]]
