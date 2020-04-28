@@ -5,8 +5,7 @@ Welcome to the user-guide for _**ResuMaster**_. _ResuMaster_ simplifies the way 
     * [[Create a new resume]]
     * [[Open an existing resume]]
     * [[Save your work]]
-    * [[Export resume data|Save Resume Data to a New File]]
-    * [[Generate resume as PDF|Render Resume as PDF]]
+    * [[Generate resume PDF]]
 2. Review (Email Resume)
     * [[Send email with PDF|Email Resume for Review]]
 3. [[Sections|Sections]]
