@@ -3,8 +3,8 @@ Welcome to the user-guide for _**ResuMaster**_. _ResuMaster_ simplifies the way 
 1. Getting Started
     * [[Terminology|Terminology for ResuMaster]]
     * [[Create a new resume]]
-    * [[Open an existing resume|Open Resume]]
-    * [[Save resume|Save Resume to Current File]]
+    * [[Open an existing resume]]
+    * [[Save resume]]
     * [[Export resume data|Save Resume Data to a New File]]
     * [[Generate resume as PDF|Render Resume as PDF]]
 2. Review (Email Resume)
