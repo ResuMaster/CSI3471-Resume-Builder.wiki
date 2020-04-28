@@ -1,4 +1,6 @@
-Welcome to the CSI3471-Resume-Builder wiki!
+Welcome to the how-to for ResuMaster. 
+
+***
 
 Topics:
 
