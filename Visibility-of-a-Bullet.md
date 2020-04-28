@@ -1,0 +1,1 @@
+how to change the visibility of a bullet
