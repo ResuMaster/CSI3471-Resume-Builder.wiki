@@ -9,3 +9,4 @@ Experience is a subsection that is part of the Experience Section. It includes I
 ## What is a bullet
 A bullet is a subsection of both the Experience subsection and the Bullet Section. It shows up as a list
 
+Next: [[Create a new resume]]
