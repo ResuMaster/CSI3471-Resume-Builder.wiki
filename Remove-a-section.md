@@ -1,4 +1,5 @@
 **Warning: This removal is permeant. The data will be removed from the resume.**
+
 To remove a section, click the **Delete Section** button above the section editor. You will be presented with a confirmation dialog before the removal occurs.
 
 **Note**: _if you are trying to simply remove the section from the PDF, but still want to keep the data in the editor, see [[Change the visibility of a section]] instead._
