@@ -1,3 +1,5 @@
+[[Home Page|Home]]
+
 1. Getting Started
     * [[Terminology|Terminology for ResuMaster]]
     * [[Create a new resume]]
