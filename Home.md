@@ -3,6 +3,7 @@ Welcome to the how-to for ResuMaster. This application will simplify the way you
 ***
 
 Topics:
+* [[Terminology|Terminology for ResuMaster]]
 1. General
 * [[Create a new resume|Create Resume]]
 * [[Open an existing resume|Open Resume]]
