@@ -16,5 +16,6 @@
     * [[Remove a section]]
     * [[Edit a section]]
     * [[Change the visibility of a section]]
+    * [[Reordering the sections]]
 1. [[Experience Subsection | Experience Subsection]]
 1. [[Bullets Subsection | Bullets Subsection]]
