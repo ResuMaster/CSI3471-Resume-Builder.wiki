@@ -12,17 +12,13 @@ Topics:
 * [[Generate resume as PDF|Render Resume as PDF]]
 2. Review (Email Resume)
 * [[Send email with PDF|Email Resume for Review]]
-3. Section
-* [[Create a section|Create Section]]
-* [[Remove a section|Remove Section]]
-* [[Edit a section|Edit Section]]
-* [[Change the visibility of a section|Visibility of a Section]]
-4. Experience
-* [[Create a experience |Create Experience]]
-* [[Remove a experience |Remove Experience]]
-* [[Edit an experience|Edit Experience]]
-* [[Change the visibility of an experience|Visibility of a Experience]]
-5. Bullets
+3. [[Sections|Sections]]
+4.[[Experience | Experience]]
+* [[Create a experience | Create Experience]]
+* [[Remove a experience | Remove Experience]]
+* [[Edit an experience | Edit Experience]]
+* [[Change the visibility of an experience | Visibility of a Experience]]
+5. [[Bullets | Bullets]]
 * [[Create a bullet |Create Bullet]]
 * [[Remove a bullet |Remove Bullet]]
 * [[Edit a bullet |Edit Bullet]]
