@@ -1,5 +1,5 @@
 ## Common features
-
+![You can edit the name and nickname.](https://drive.google.com/uc?export=download&id=1FoRVHK7Gz2mG6TKFMva6v-KJLH0z_6qI)
 ## Header-specific features
 
 ## Text Blurb-specific features
