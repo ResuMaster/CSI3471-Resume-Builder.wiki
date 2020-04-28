@@ -4,7 +4,7 @@ Topics:
 
 * [[Create a new resume|Create Resume]]
 * [[Open an existing resume|Open Resume]]
-* [[Save resume|Save Resume]]
+* [[Save resume|Save Resume to Current File]]
 * [[Export resume data|Save Resume Data]]
 * [[Generate resume as PDF|Render Resume as PDF]]
 
