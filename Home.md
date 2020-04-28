@@ -5,13 +5,13 @@ Welcome to the how-to for ResuMaster. This application will simplify the way you
 Topics:
 * [[Terminology|Terminology for ResuMaster]]
 1. General
-* [[Create a new resume|Create Resume]]
-* [[Open an existing resume|Open Resume]]
-* [[Save resume|Save Resume to Current File]]
-* [[Export resume data|Save Resume Data to a New File]]
-* [[Generate resume as PDF|Render Resume as PDF]]
+    * [[Create a new resume|Create Resume]]
+    * [[Open an existing resume|Open Resume]]
+    * [[Save resume|Save Resume to Current File]]
+    * [[Export resume data|Save Resume Data to a New File]]
+    * [[Generate resume as PDF|Render Resume as PDF]]
 2. Review (Email Resume)
-* [[Send email with PDF|Email Resume for Review]]
+    * [[Send email with PDF|Email Resume for Review]]
 3. [[Sections|Sections]]
 4. [[Experience Subsection | Experience Subsection]]
 5. [[Bullets Subsection | Bullets Subsection]]
