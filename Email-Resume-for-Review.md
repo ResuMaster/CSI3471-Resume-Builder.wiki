@@ -1,1 +1,0 @@
-Pictures still need to be taken
