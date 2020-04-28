@@ -14,4 +14,4 @@ Editor panes for each of the section types can be seen below. In reading order, 
 ***
 Previous Topic: [[Sharing your resume via email]]
 
-Next Topic: [[Types of sections]]
+Next Topic: [[Create a section]]
