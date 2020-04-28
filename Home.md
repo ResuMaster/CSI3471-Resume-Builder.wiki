@@ -13,7 +13,7 @@ Welcome to the user-guide for _**ResuMaster**_. _ResuMaster_ simplifies the way 
     * [[Edit a section]]
     * [[Remove a section]]
     * [[Change the visibility of a section]]
-    * [[Reordering the sections]]
+    * [[Reordering sections]]
 1. [[Experience Subsection | Experience Subsection]]
     * [[Create an experience]]
     * [[Edit an experience]]
