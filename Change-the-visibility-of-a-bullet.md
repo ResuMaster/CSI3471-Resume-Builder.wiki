@@ -1,0 +1,1 @@
+![Change the visibility of a bullet](https://drive.google.com/file/d/1V4grisw45k7YUq6Fm38E8rW1TzwEYzQD/view?usp=sharing)
