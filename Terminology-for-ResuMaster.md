@@ -11,4 +11,4 @@ A bullet is a subsection of both the Experience subsection and the Bullet Sectio
 
 ***
 
-Next: [[Create a new resume]]
+Next Topic: [[Create a new resume]]
