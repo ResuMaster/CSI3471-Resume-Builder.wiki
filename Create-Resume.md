@@ -1,11 +1,9 @@
-# How to Create a New Resume Data File
-###  **Note:** *Generally speaking a person will only need one resume data file.*
-This option should only be needed for a new user who does not already have a resume file on this device. With the added ability to change the visibility of sections and subsections within this application creating multiple resume data files should not be needed.
+# How to Create a New Resume
+## Note: avoiding unnecessary extra files
+Generally speaking, a person will only need one resume data file. This is because, with the ability to change the visibly of elements of the resume, you can place all of the variations of your resume in one data file and only export ones that are relevant at a particular moment in time. This option is designed for someone just starting with _ResuMaster_.
 
-If no resume is open
-* click create resume
+## Instructions
+![Click the "Create New Resume Button"](https://drive.google.com/uc?export=download&id=1no9fssZ0uZD2xU_PMkx9_P01AA82OUa2)
+Simply click the **Create a New Resume** button to open the _ResuMaster_ editor with a new, default resume.
 
-If resume is open
-* Save the current resume
-* navigate to new resume
-* create new resume
+**If the editor is already open, close _ResuMaster_ and reopen it.**
