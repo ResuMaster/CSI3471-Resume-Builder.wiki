@@ -6,8 +6,7 @@ Welcome to the user-guide for _**ResuMaster**_. _ResuMaster_ simplifies the way 
     * [[Open an existing resume]]
     * [[Save your work]]
     * [[Generate resume PDF]]
-2. Review (Email Resume)
-    * [[Send email with PDF|Email Resume for Review]]
-3. [[Sections|Sections]]
-4. [[Experience Subsection | Experience Subsection]]
-5. [[Bullets Subsection | Bullets Subsection]]
+    * [[Sharing your resume via email]]
+1. [[Sections|Sections]]
+1. [[Experience Subsection | Experience Subsection]]
+1. [[Bullets Subsection | Bullets Subsection]]
