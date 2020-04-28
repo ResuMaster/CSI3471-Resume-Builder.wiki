@@ -1,4 +1,5 @@
 ## Common features
+![What is in a section.](https://drive.google.com/uc?export=download&id=1tzWRgQzYcc5-O6hUt_8tGMXP491wfhgs)
 ![You can edit the name and nickname.](https://drive.google.com/uc?export=download&id=1FoRVHK7Gz2mG6TKFMva6v-KJLH0z_6qI)
 ## Header-specific features
 
