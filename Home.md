@@ -13,5 +13,5 @@ Topics:
 2. Review (Email Resume)
 * [[Send email with PDF|Email Resume for Review]]
 3. [[Sections|Sections]]
-4. [[Experience | Experience]]
-5. [[Bullets | Bullets]]
+4. [[Experience Subsection | Experience]]
+5. [[Bullets Subsection | Bullets]]
