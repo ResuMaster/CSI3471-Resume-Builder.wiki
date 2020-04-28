@@ -6,4 +6,4 @@ To toggle the visibility of a section, click the **Visibility** checkbox next to
 
 Previous Topic: [[Remove a section]]
 
-Next Topic: [[Create an experience]]
+Next Topic: [[Reordering sections]]
