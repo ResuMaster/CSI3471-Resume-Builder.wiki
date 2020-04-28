@@ -1,4 +1,3 @@
-# How to Create a New Resume
 ## Note: avoiding unnecessary extra files
 Generally speaking, a person will only need one resume data file. This is because, with the ability to change the visibly of elements of the resume, you can place all of the variations of your resume in one data file and only export ones that are relevant at a particular moment in time. This option is designed for someone just starting with _ResuMaster_.
 
