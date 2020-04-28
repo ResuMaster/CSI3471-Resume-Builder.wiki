@@ -7,3 +7,8 @@ Simply click the **Create a New Resume** button to open the _ResuMaster_ editor 
 **If the editor is already open, close _ResuMaster_ and reopen it.**
 ![Click the "Create New Resume Button"](https://drive.google.com/uc?export=download&id=1no9fssZ0uZD2xU_PMkx9_P01AA82OUa2)
 ![Open File Dialog](https://drive.google.com/uc?export=download&id=1FJMiqSjA5jB7QCqY3x3sxWqySY0qaAOG)
+
+***
+
+Previous Topic: [[Terminology|Terminology for ResuMaster]]
+Next Topic: [[Open an existing resume]]
