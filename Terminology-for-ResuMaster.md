@@ -1,7 +1,7 @@
 ## What is a resume
-A resume is all of the sections and subsections that exist. Sometimes it is called resume data, as its information is stored in a data file, and you can choose what to display from the resume data to the rendered PDF.
+A _resume_ is all of the sections and subsections that exist. Sometimes it is called resume data, as its information is stored in a data file, and you can choose what to display from the resume data to the rendered PDF.
 ## What are the benefits
-The benefits of using ResuMaster is that all of the information you have across multiple resumes is now in one easy spot. You Have the ability to quickly create a resume by selecting and deselecting which object you want visible and then exporting the resume.
+The benefits of using **ResuMaster** is that all of the information you have across multiple resumes is now in one easy spot. You Have the ability to quickly create a resume by selecting and deselecting which object you want visible and then exporting the resume.
 ## What is generating resume
 Generating resume refers to the process of creating the PDF version on the resume data. Refer below to visibility to know what will be displayed on resume.
 ## What is the visibility
@@ -26,9 +26,9 @@ There are 4 types of sections:
 ![](https://drive.google.com/uc?export=download&id=11boagAPweo3DCmKvk2Etg8AryzKZbCoq)
 
 ## What is an experience
-Experience is a subsection that is part of the Experience Section. It encompasses the organization, date, location, and position, as well as the list of bullets.
+_Experience_ is a subsection that is part of the Experience Section. It encompasses the organization, date, location, and position, as well as the list of bullets.
 ## What is a bullet
-A bullet is a subsection of both the Experience subsection and the Bullet Section. It shows up as a list item and is used to give points.
+A _bullet_ is a subsection of both the Experience subsection and the Bullet Section. It shows up as a list item and is used to give points.
 
 ***
 
