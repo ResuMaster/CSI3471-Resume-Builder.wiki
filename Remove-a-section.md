@@ -1,4 +1,4 @@
-**Warning: This removal is permeant. The data will be removed from the resume.**
+**Warning: This removal is permanent. The data will be removed from the resume.**
 
 To remove a section, click the **Delete Section** button above the section editor. You will be presented with a confirmation dialog before the removal occurs.
 
