@@ -33,4 +33,6 @@ A "bullet point" or "bullet" is a subsection of both the experience subsection a
 
 ***
 
+Previous Topic: [[Home]]
+
 Next Topic: [[Create a new resume]]
