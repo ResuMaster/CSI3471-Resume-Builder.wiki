@@ -32,3 +32,7 @@ Below you can find all of the information that you need to use _ResuMaster_ to i
     * [[Remove a bullet]]
     * [[Change the visibility of a bullet]]
     * [[Reordering the bullets]]
+
+***
+
+Next Topic: [[Terminology for ResuMaster]]
