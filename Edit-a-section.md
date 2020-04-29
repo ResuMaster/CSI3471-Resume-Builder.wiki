@@ -17,9 +17,9 @@ The entire editor for a text blurb section is simply that, a large text box. Cli
 
 ![Edit the text by typing in the text box.](https://drive.google.com/uc?export=download&id=1ajOp2ACC6Ips8MrzVR5OsJ5xZiIzdWJd)
 ## Bullet Points-specific features
-See [[Bullets Subsection]] for more information on how to edit bullet point sections.
+See [[Bullets Subsection]] for more information on how to edit bullet point specific features.
 ## Experience List-specific features
-See [[Experience Subsection]] for more information on how to edit experience sections.
+See [[Experience Subsection]] for more information on how to edit experience specific features.
 ***
 
 Previous Topic: [[Create a section]]
