@@ -1,7 +1,5 @@
 ## What is a resume
 A _resume_ is all of the sections and subsections that exist. Sometimes it is called resume data, as its information is stored in a data file, and you can choose what to display from the resume data to the rendered PDF.
-## What are the benefits
-The benefits of using **ResuMaster** is that all of the information you have across multiple resumes is now in one easy spot. You Have the ability to quickly create a resume by selecting and deselecting which object you want visible and then exporting the resume.
 ## What is generating resume
 Generating resume refers to the process of creating the PDF version on the resume data. Refer below to visibility to know what will be displayed on resume.
 ## What is the visibility
