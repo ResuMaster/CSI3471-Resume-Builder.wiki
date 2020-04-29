@@ -10,13 +10,21 @@ The visibility of an object is what decides if it shows up on the PDF resume or 
 A section is a group of related things on a resume. This can vary from the list of thing that you know, the education that you have to the header information at the top of a resume.
 There are 4 types of sections:
 * A Header Section - usually the bit at the top of the resume. This includes your name and contact information.
+
 ![](https://drive.google.com/uc?export=download&id=1H_GVqOLgNbS-CvH7V3Hq4-LSo-njfbsd)
+
 * A Text Section - This can be used for anything that is a block of text on the resume. Often this is used for a profile.
+
 ![](https://drive.google.com/uc?export=download&id=1IfQwJT1FujnO0DvYzcqjIYpT_0xkgj5f)
+
 * An Experience Section - This is what is used for both work experience and education as they are the same format. It has a space for the organization, date, location, and position, as well as a list of bullets.
+
 ![](https://drive.google.com/uc?export=download&id=1ohLPtEhgAbxVLyYUsZLLhyPLqsRX3kAR)
+
 * Bullets Section - This is a section is used to organize a list. It can be used for additional information, or a list of things you know.
+
 ![](https://drive.google.com/uc?export=download&id=11boagAPweo3DCmKvk2Etg8AryzKZbCoq)
+
 ## What is an experience
 Experience is a subsection that is part of the Experience Section. It encompasses the organization, date, location, and position, as well as the list of bullets.
 ## What is a bullet
