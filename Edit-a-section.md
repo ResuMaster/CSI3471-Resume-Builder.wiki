@@ -1,8 +1,9 @@
+Below lists the many different things you can edit about your resume! To see sample images, visit the [[Terminology|Terminology for ResuMaster]] page.
+
 ## Common features
 * **Section Title** is what is displayed on the resume.
 * **Nickname** is the name visible in the side column on the left for easy reference.
 
-![What is in a section.](https://drive.google.com/uc?export=download&id=1tzWRgQzYcc5-O6hUt_8tGMXP491wfhgs)
 ![You can edit the name and nickname.](https://drive.google.com/uc?export=download&id=1FoRVHK7Gz2mG6TKFMva6v-KJLH0z_6qI)
 ## Header-specific features
 * **Link** is a link or email address to be displayed in the bottom-left of the header.
