@@ -1,1 +1,0 @@
-Add a bullet in both experience and bullet Category
